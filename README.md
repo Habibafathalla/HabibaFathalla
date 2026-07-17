@@ -36,7 +36,7 @@ My background bridges machine learning, computer vision, and biomedical applicat
 - **[VAE & DDPM from Scratch](https://github.com/Habibafathalla/-Implementing-VAE-and-DDPM-Architectures-)** — Implemented VAE and DDPM generative models from scratch in PyTorch on Fashion-MNIST, evaluated using FID and Inception Score.
 - **[AI-Powered Mobile Performance Monitor](https://github.com/Habibafathalla/AI-Mobile-Performance-Monitor-Application.git)** — Flutter app providing real-time device performance insights and AI-driven diagnostics, with offline (Gemma-2B) and online (GPT-4-mini) chat.
 - **[Brain Tumor Detection](https://github.com/Habibafathalla/Brain-Tumor-Detection-using-ML.git))** — ML-based system with advanced image preprocessing to improve tumor visibility and classification accuracy.
-- **[Stroke Blood Clot Origin Classification](https://github.com/Romaisaa/Image-Classification-of-Stroke-Blood-Clot-Origin.git)** — Deep learning models classifying acute ischemic stroke subtypes from whole-slide digital pathology images.
+- **[Stroke Blood Clot Origin Classification](https://github.com/Habibafathalla/Image-Classification-of-Stroke-Blood-Clot-Origin.git)** — Deep learning models classifying acute ischemic stroke subtypes from whole-slide digital pathology images.
 - **[Computer Vision for Image Pre-processing](https://github.com/Habibafathalla/Computer_Vision.git)** — Qt/C++ desktop app for filtering, edge/boundary detection, feature extraction, segmentation, and face recognition.
 
 
