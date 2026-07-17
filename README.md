@@ -1,16 +1,21 @@
-## Hi there 👋
+## Hi, I'm Habiba Fathalla 👋
 
-<!--
-**Habibafathalla/HabibaFathalla** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an Algorithm Engineer specializing in signal processing, power-system
+monitoring, medical-device software, and applied artificial intelligence.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+## 🔭 What I Work On
+-  Digital signal processing algorithms for real time monitoring systems
+- VFD and power quality signal analysis
+- PV system diagnostics and I–V curve analysis
+- Hearing aid software and hardware communication
+- Computer vision and semantic segmentation
+- Algorithm implementation, testing, and validation
+  
+ 🛠️ Technical Skills
+  - **Languages:** C#, Python, MATLAB, C++, SQL  
+  - **AI & Computer Vision:** PyTorch, Segmentation Models, U-Net, DeepLabV3, SegFormer  
+  - **Signal Processing:** FFT, filtering, feature extraction, event detection  
+  - **Development:** .NET, WinForms, Git, GitHub, Visual Studio  
+  - **Engineering:** Power quality, VFDs, PV systems, medical devices
 -->
